@@ -1,0 +1,6 @@
+To access our hospit-AI-lizer webApp simply:
+1. Open the folder smart-assistant-app with VS code(or any IDE that is compatible with html, javascript and css)
+2. Right click index.html and run with a live sever
+3. This will take you to a web App where you can enter details specified
+
+THANK YOU!!!!!!!!ENJOY

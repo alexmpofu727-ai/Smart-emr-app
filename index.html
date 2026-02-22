@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Hospit-AI-lizer Smart EMR</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jsPDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <img src="images/logo.png" class="banner-logo">
+    </div>
+
+    <!-- Main Title -->
+    <h1 class="main-title">
+        Hospit-<span class="ai">AI</span>-lizer Smart EMR
+    </h1>
+
+    <!-- Form Section -->
+    <div class="form-container">
+
+        <h2>Patient Registration</h2>
+
+        <form>
+
+            <label>Full Name:</label>
+            <input type="text" id="fullname">
+
+            <label>Age:</label>
+            <input type="number" id="age">
+
+            <label>Date of Birth:</label>
+            <input type="date" id="dob" max="2026-12-31">
+
+            <label>Chronic Diseases:</label>
+            <input type="text" id="disease">
+
+            <label>Symptoms:</label>
+            <textarea id="symptoms" rows="4"></textarea>
+
+            <button type="button" onclick="startVoiceInput()" class="voice-btn">
+             🎤 Speak Symptoms
+            </button>
+            
+            <button type="button" onclick="analyzeSymptoms()">Analyze</button>
+
+            <button type="button" onclick="generatePDF()">
+                Generate EMR PDF
+            </button>
+
+            <div id="result"></div>
+
+        </form>
+
+    </div>
+
+    <!-- Main Script -->
+    <script src="script.js"></script>
+
+</body>
+</html>
